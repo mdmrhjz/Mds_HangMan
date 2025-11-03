@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Md\'s HangMan</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="submit">SUBMIT</string>
+    <string name="enter_your_input_here">Enter your input here</string>
+    <string name="tries_left">"Tries left: "</string>
+    <string name="letters_used">"Letters Used: "</string>
+    <string name="guess_the_letters_correctly_to_win_the_game">Guess the letters correctly to win the game...</string>
+    <string name="start">START</string>
+    <string name="welcome_to_nthe_hangman_game">WELCOME TO \nTHE HANGMAN GAME</string>
+</resources>
