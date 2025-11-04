@@ -4,8 +4,8 @@ import java.util.Random;
 
 public class Utils {
 
-    private static Random rand = new Random();
-    private static String[] words = {"uvpawpyjzlk", "lbaypc", "lyhtaonpu"
+    private static final Random rand = new Random();
+    private static final String[] words = {"uvpawpyjzlk", "lbaypc", "lyhtaonpu"
             ,"uvpahcpylk", "ljyvcpk", "lahyvajvk", "jpthufk", "lrhbxoayhl", "fapjpazhsl", "uvpzzptl"
             ,"fyhupkyvhyael", "uvpajpm", "uvpahbajbsm", "hsbtyvm", "uvpahkubvm", "fyvsn", "lzbvoullyn"
             ,"yhapbn", "ulchlo", "fyvazpo", "ylwllrlzbvo", "fapuhtbo", "uvpajlqup", "uvpabapazup"

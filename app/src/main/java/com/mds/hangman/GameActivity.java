@@ -16,7 +16,6 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import com.mds.hangman.HangMan.Crypt;
 import com.mds.hangman.HangMan.Utils;
 
 public class GameActivity extends AppCompatActivity {
@@ -30,7 +29,7 @@ public class GameActivity extends AppCompatActivity {
     Button submitBtnGame;
     ImageView hangmanImageView;
     private String currentInputValue;
-    private int[] hangmanStagesName = {
+    private final int[] hangmanStagesName = {
             R.drawable.hangman_0,
             R.drawable.hangman_1,
             R.drawable.hangman_2,
