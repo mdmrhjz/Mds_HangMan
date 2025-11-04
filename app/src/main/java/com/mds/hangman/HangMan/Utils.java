@@ -89,11 +89,18 @@ public class Utils {
     private static StringBuilder guessedWord = new StringBuilder();
     private static int randomNumber;
     private static int remainingAttempts;
+    private static int totalRemainingAttempts;
+    private static int stagedAttempts;
+    private static final int stagedAttemptsFactor = 6;
 
 
     // ----------> For  both the Game's Logic & UI <----------
     public static int getRemainingAttempts() {
         return remainingAttempts;
+    }
+
+    public static int getStagedAttempts() {
+        return stagedAttempts;
     }
 
     public static boolean hasWonTheGame() {
@@ -103,6 +110,8 @@ public class Utils {
     private static void generateRandomNumberAndAttempts() {
         randomNumber = rand.nextInt(words.length);
         remainingAttempts = words[randomNumber].length()/2 + 1;
+        totalRemainingAttempts = remainingAttempts;
+        stagedAttempts = Math.round((float) ((totalRemainingAttempts - remainingAttempts) / totalRemainingAttempts) * stagedAttemptsFactor);
     }
 
     public static String generate_DashedWord_And_GuessedWord() {
@@ -150,6 +159,7 @@ public class Utils {
             // If its a wrong guess, decrement attempts
             if (!Crypt.decrypt(words[randomNumber]).toUpperCase().contains(newChar)) {
                 remainingAttempts--;
+                stagedAttempts = Math.round(((float) (totalRemainingAttempts - remainingAttempts) / totalRemainingAttempts) * stagedAttemptsFactor);
                 returnValue = "Wrong Guess!";
             }
         }

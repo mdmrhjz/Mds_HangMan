@@ -6,4 +6,5 @@
     <color name="button_background">#2C2526</color>
     <color name="card_background">#715A5A</color>
     <color name="welcome_text">#715A5A</color>
+    <color name="hangman_stroke">#000000</color>
 </resources>
